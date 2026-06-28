@@ -1,0 +1,55 @@
+.navbar{
+
+    background:#1976D2;
+
+    color:white;
+
+    padding:22px 0;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+
+}
+
+.navbar-content{
+
+    width:92%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+}
+
+.logo-icon{
+
+    font-size:42px;
+
+}
+
+.logo h1{
+
+    margin:0;
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+.logo p{
+
+    margin-top:4px;
+
+    opacity:.9;
+
+}

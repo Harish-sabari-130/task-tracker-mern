@@ -1,0 +1,227 @@
+.task-card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:24px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+
+    transition:.25s ease;
+
+    border:1px solid #ececec;
+
+}
+
+.task-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 14px 30px rgba(0,0,0,.14);
+
+}
+
+.card-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    gap:16px;
+
+}
+
+.card-header h2{
+
+    margin:0;
+
+    font-size:22px;
+
+    font-weight:600;
+
+    color:#212121;
+
+}
+
+.description{
+
+    margin:0;
+
+    color:#616161;
+
+    line-height:1.7;
+
+}
+
+.status-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+}
+
+.priority,
+.status{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    padding:8px 14px;
+
+    border-radius:999px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    color:white;
+
+}
+
+/* Priority */
+
+.priority.high{
+
+    background:#D32F2F;
+
+}
+
+.priority.medium{
+
+    background:#ED6C02;
+
+}
+
+.priority.low{
+
+    background:#2E7D32;
+
+}
+
+/* Status */
+
+.status.pending{
+
+    background:#F9A825;
+
+}
+
+.status.in-progress{
+
+    background:#1976D2;
+
+}
+
+.status.completed{
+
+    background:#2E7D32;
+
+}
+
+.date{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    color:#616161;
+
+    font-size:14px;
+
+}
+
+.buttons{
+
+    display:flex;
+
+    gap:14px;
+
+    margin-top:8px;
+
+}
+
+.edit-btn,
+.delete-btn{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:8px;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:13px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.edit-btn{
+
+    background:#1976D2;
+
+    color:white;
+
+}
+
+.edit-btn:hover{
+
+    background:#1565C0;
+
+}
+
+.delete-btn{
+
+    background:#D32F2F;
+
+    color:white;
+
+}
+
+.delete-btn:hover{
+
+    background:#C62828;
+
+}
+
+@media(max-width:768px){
+
+.buttons{
+
+    flex-direction:column;
+
+}
+
+}
